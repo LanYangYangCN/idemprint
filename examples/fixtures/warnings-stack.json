@@ -1,0 +1,13 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "三条合规提示叠加：结论仍是 sound",
+  "key": {
+    "normalize": "casefold"
+  },
+  "fingerprint": {
+    "mismatchStatus": "409"
+  },
+  "record": {
+    "storeErrors": "yes"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "错误响应也写进记录：瞬时 500 被粘住",
+  "record": {
+    "storeErrors": "yes"
+  }
+}

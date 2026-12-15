@@ -1,0 +1,5 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "缺键处置声明为 opaque",
+  "missingKey": "opaque"
+}

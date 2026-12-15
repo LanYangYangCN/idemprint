@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "key 里多了不认识的字段",
+  "key": {
+    "scope": "tenant"
+  }
+}

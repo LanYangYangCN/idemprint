@@ -1,0 +1,8 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "既有可复现违规又有 opaque dial：违规优先",
+  "fingerprint": {
+    "mode": "none"
+  },
+  "replay": "opaque"
+}

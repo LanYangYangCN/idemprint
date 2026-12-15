@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "指纹算不出来时跳过比对：换 Content-Type 绕过指纹",
+  "fingerprint": {
+    "onUncomputable": "skip-check"
+  }
+}

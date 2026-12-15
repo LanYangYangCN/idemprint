@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "执行前不写占位记录：并发同键请求各执行一次",
+  "record": {
+    "storeInFlight": "no"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "多处叠加：无指纹 + 跨租户共享记录 + TTL 短于重试窗口",
+  "key": {
+    "scopeTenant": "omitted"
+  },
+  "fingerprint": {
+    "mode": "none"
+  },
+  "record": {
+    "ttlSeconds": 10,
+    "retryWindowSeconds": 300
+  }
+}

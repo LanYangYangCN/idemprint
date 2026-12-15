@@ -1,0 +1,5 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "识别为重复但仍再次执行处理器",
+  "replay": "re-execute"
+}

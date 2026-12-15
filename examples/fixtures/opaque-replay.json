@@ -1,0 +1,5 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "重复请求的处置声明为 opaque",
+  "replay": "opaque"
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "记录键不含租户：另一租户用同一把键重放",
+  "key": {
+    "scopeTenant": "omitted"
+  }
+}

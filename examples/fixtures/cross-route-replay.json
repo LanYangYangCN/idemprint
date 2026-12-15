@@ -1,0 +1,10 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "记录键与指纹都不含路由：同键跨路由重放",
+  "key": {
+    "scopeRoute": "omitted"
+  },
+  "fingerprint": {
+    "coversRoute": "no"
+  }
+}

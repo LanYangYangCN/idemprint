@@ -1,0 +1,5 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "缺键直接执行：重试时同样缺键就执行两次",
+  "missingKey": "proceed"
+}

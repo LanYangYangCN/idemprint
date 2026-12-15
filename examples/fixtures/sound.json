@@ -1,0 +1,23 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "订单接口：默认口径（canonical 指纹 + 租户/路由隔离 + 24h 保留）",
+  "key": {
+    "normalize": "exact",
+    "scopeTenant": "included",
+    "scopeRoute": "included"
+  },
+  "fingerprint": {
+    "mode": "canonical",
+    "coversRoute": "yes",
+    "onUncomputable": "reject",
+    "mismatchStatus": "422"
+  },
+  "record": {
+    "ttlSeconds": 86400,
+    "retryWindowSeconds": 60,
+    "storeInFlight": "yes",
+    "storeErrors": "no"
+  },
+  "missingKey": "reject-400",
+  "replay": "cached"
+}

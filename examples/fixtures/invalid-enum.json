@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "枚举值不认识",
+  "fingerprint": {
+    "mode": "hash"
+  }
+}

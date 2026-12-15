@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "指纹模式声明为 opaque：行为不在模型内",
+  "fingerprint": {
+    "mode": "opaque"
+  }
+}

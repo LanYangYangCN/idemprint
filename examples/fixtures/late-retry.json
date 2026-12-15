@@ -1,0 +1,8 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "TTL 30s 短于客户端重试窗口 600s：晚到重试二次执行",
+  "record": {
+    "ttlSeconds": 30,
+    "retryWindowSeconds": 600
+  }
+}

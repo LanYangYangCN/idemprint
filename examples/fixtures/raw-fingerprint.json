@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "raw 指纹：同一份 JSON 键序不同就判冲突",
+  "fingerprint": {
+    "mode": "raw"
+  }
+}

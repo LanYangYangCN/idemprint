@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "mismatchStatus 写成数字",
+  "fingerprint": {
+    "mismatchStatus": 422
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "重试窗口是负数",
+  "record": {
+    "retryWindowSeconds": -5
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "不计算指纹：同键不同请求体被当成重试",
+  "fingerprint": {
+    "mode": "none"
+  }
+}

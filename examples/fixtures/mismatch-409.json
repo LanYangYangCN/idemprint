@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "同键异请求用 409 拒绝：与「处理中」冲突",
+  "fingerprint": {
+    "mismatchStatus": "409"
+  }
+}

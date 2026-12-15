@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "键去首尾空白：带空格的同一个键折叠成同一把",
+  "key": {
+    "normalize": "trim"
+  }
+}

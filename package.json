@@ -1,0 +1,55 @@
+{
+  "name": "idemprint",
+  "version": "0.1.0",
+  "description": "审一份幂等键 + 请求指纹策略：同一把 Idempotency-Key 被第二个不同请求（请求体 / 租户 / 路由 / Content-Type / 时间窗）复用时，会不会被误绑、重放错误响应、二次执行，或把合法重试判成冲突。结构证明 × 真实求值器见证两层独立证据，三值结论 sound / violation / unproven。零运行时依赖。",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "idemprint": "bin/idemprint.mjs"
+  },
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./policy": "./src/policy.mjs",
+    "./audit": "./src/audit.mjs",
+    "./rules": "./src/rules.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "demo": "node examples/demo.mjs",
+    "sync": "node scripts/check-rules-sync.mjs",
+    "check:readme": "node scripts/check-readme-commands.mjs",
+    "mutate": "node scripts/mutate.mjs",
+    "stress": "node scripts/stress.mjs",
+    "crosscheck": "node scripts/crosscheck.mjs",
+    "gates": "npm test && npm run sync && npm run check:readme && npm run mutate && npm run stress && npm run crosscheck && npm run demo"
+  },
+  "keywords": [
+    "idempotency",
+    "idempotency-key",
+    "fingerprint",
+    "http-api",
+    "ietf",
+    "replay",
+    "conflict",
+    "counterexample",
+    "witness",
+    "static-analysis",
+    "zero-dependency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LanYangYangCN/idemprint"
+  }
+}

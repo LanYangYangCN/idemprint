@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "TTL 不是正整数",
+  "record": {
+    "ttlSeconds": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "idemprint.policy.v1",
+  "name": "键大小写折叠：Key-A 与 key-a 折叠成同一把",
+  "key": {
+    "normalize": "casefold"
+  }
+}
